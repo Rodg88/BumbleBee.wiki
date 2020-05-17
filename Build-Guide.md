@@ -12,7 +12,7 @@ Add the main Truss to the right side of the core. Holding alt (option on mac) wh
 Add the full sized double-propellers to the nodes on the truss
 ![](https://i.imgur.com/2T30Rpv.png)
 
-Select the "Mirror Rotors" option in the right click menu of the rear propeller. This allows the props to all fit in the aeroshell, and mirrors the direction of rotation for accuracy
+Select the "Mirror Rotors" option in the right click menu of the rear propeller. This allows the props to all fit in the aeroshell, and mirrors the direction of rotation for Real Life quad-copter drone accuracy
 ![](https://i.imgur.com/ZtRleY3.png)
 
 Alt-click (option-click on mac) to pick up a copy of the right-side truss, and rotate it twice with Q or E, and attach to the left side node (hold alt to snap to node again)
