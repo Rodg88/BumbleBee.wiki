@@ -21,7 +21,7 @@ Alt-click (option-click on mac) to pick up a copy of the right-side truss, and r
 Right click on the left truss, and set it to the left/red side option. The 'leading edge' of the truss beams should be high.
 ![](https://i.imgur.com/z6BFbgO.png)
 
-Attach the RTG to the back (rotate once with S and the nodes should snap), and the antenna to the front top node (alt to snap to node very useful here)
+Attach the RTG to the back (rotate once with S and the nodes should snap), and the antenna to the front top node (alt for snap-to-node is very useful here)
 ![](https://i.imgur.com/ftIPSzL.png)
 
 The sensor package should attach to the top rear, with the front 'leg' positioned over the small hex ring in the texture
